@@ -23,5 +23,5 @@
 
 ## Day 3 : Microservices
 1. Deploy with Docker
-2. Monitoring service
-3. Tracing service
+2. Monitoring service with Micrometer
+3. Tracing service with Zipkins
